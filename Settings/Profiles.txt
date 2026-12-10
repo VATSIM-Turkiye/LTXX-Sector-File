@@ -492,7 +492,7 @@ ATIS2:Trabzon Ground
 ATIS3:Info at vatsim.tr - Feedback at vatsim.tr/feedback
 ATIS4:
 PROFILE:LTCG_TWR:50:4
-ATIS2:Trazbon Tower
+ATIS2:Trabzon Tower
 ATIS3:Info at vatsim.tr - Feedback at vatsim.tr/feedback
 ATIS4:
 PROFILE:LTCI_GND:20:3
@@ -560,11 +560,11 @@ ATIS2:Mardin Tower
 ATIS3:Info at vatsim.tr - Feedback at vatsim.tr/feedback
 ATIS4:
 PROFILE:LTCS_GND:50:3
-ATIS2:Gap Ground
+ATIS2:GAP Ground
 ATIS3:Info at vatsim.tr - Feedback at vatsim.tr/feedback
 ATIS4:
 PROFILE:LTCS_TWR:50:4
-ATIS2:Gap Tower
+ATIS2:GAP Tower
 ATIS3:Procedural Control for LTCS
 ATIS4:Info at vatsim.tr - Feedback at vatsim.tr/feedback
 PROFILE:LTCT_GND:20:3
